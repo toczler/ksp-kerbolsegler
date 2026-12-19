@@ -1,0 +1,76 @@
+{
+  "craft": "Kerbolsegler",
+  "part_count": 31,
+  "crew": 0,
+  "mass_t": 60.81,
+  "sea_level_launch_twr": 1.79,
+  "orbiter_dry_mass_t": 1.57,
+  "fairing": {
+    "profile_h_r_m": [
+      [
+        0,
+        0.75
+      ],
+      [
+        0.4,
+        1.0
+      ],
+      [
+        1.4,
+        1.0
+      ],
+      [
+        1.9,
+        0.8
+      ],
+      [
+        2.3,
+        0.45
+      ],
+      [
+        2.5,
+        0.2
+      ]
+    ],
+    "measured_in_game": false
+  },
+  "ideal_vacuum_delta_v_m_s": {
+    "parallel_booster_burn": 1065,
+    "remaining_core": 3202,
+    "orbiter": 4284
+  },
+  "needed_m_s": {
+    "ejection_perihelion_5_3_Gm": 1710,
+    "perihelion_trim": 100,
+    "source": "vis-viva: Kerbin 13.6 Gm, perihelion at Moho distance, from 80 km"
+  },
+  "masses_t": {
+    "orbiter": {
+      "wet": 0.49500000000000005,
+      "dry": 0.49500000000000005,
+      "propellant": 0.0
+    },
+    "transfer": {
+      "wet": 5.075,
+      "dry": 1.075,
+      "propellant": 4.0
+    },
+    "core": {
+      "wet": 39.540000000000006,
+      "dry": 7.539999999999999,
+      "propellant": 32.0
+    },
+    "booster": {
+      "wet": 15.699999999999998,
+      "dry": 3.1599999999999997,
+      "propellant": 12.54
+    }
+  },
+  "stages": {
+    "5": "Skipper + 2 Thumper: launch",
+    "4": "Separate boosters + ignite 4 Sepratrons",
+    "3": "Jettison payload fairing (above the atmosphere)",
+    "2": "Separate core + ignite the orbiter Terrier"
+  },
+  "validation": "Static checks by this script only; not yet loaded or flown in the game."
+}
