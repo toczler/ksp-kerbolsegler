@@ -5,6 +5,8 @@
 **Kerbolsegler** leaves Kerbin against its orbital motion and falls towards Kerbol,
 the Sun of the Kerbol system, like a real solar orbiter: no planet to reach, no transfer window.
 
+![Kerbolsegler near the perihelion, panels towards Kerbol](docs/probe-and-kerbol.png)
+
 | Phase | Delta-v (from an 80 km Kerbin orbit) |
 |---|---|
 | A. Ejection, perihelion at Moho's distance (5.3 Gm, period 246 days) | ~1,710 m/s |
@@ -26,6 +28,11 @@ Kerbol shines 6.7 times as strongly as at Kerbin.
 put the perihelion at 5.2657 Gm, 0.05 % off the target, so no trim burn was needed. At the
 perihelion the hottest part reached 27 % of its limit, the battery was full and each solar
 panel gave 12.1 EC/s (3.4 EC/s at Kerbin's distance), with 2,562 m/s left.
+
+| | |
+|---|---|
+| ![The probe on its transfer stage near the perihelion](docs/probe-near-perihelion.png) | ![Kerbolsegler on the launch pad](docs/kerbolsegler-on-the-pad.png) |
+| Near the perihelion | On the launch pad |
 
 Part of a series of Kerbal Space Program missions flown by Python autopilots through
 [kRPC](https://krpc.github.io/krpc/) (KSP 1.12.5, kRPC 0.6.0): [Munfalke 1](https://github.com/toczler/ksp-munfalke)
